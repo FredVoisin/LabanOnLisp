@@ -1,4 +1,5 @@
-[![DOI](https://zenodo.org/badge/github/1383979106.svg)](https://doi.org/10.5281/zenodo.25021867)
+[![DOI](https://zenodo.org/badge/github/1383979106.svg)](https://doi.org/10.5281/zenodo.25021867) [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0002-7879-5304)
+
 
 # LabanOnLisp
 
