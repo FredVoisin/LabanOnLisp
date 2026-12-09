@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1383979106.svg)](https://doi.org/10.5281/zenodo.25021867)
+
 # LabanOnLisp
 
 Lisp Environment For Choreography, by Myriam Gourfink, Kasper T. Tœplitz & Fred Voisin
